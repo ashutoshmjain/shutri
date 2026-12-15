@@ -6,7 +6,7 @@ Example 250 What Exactly is Infinity: podcast, sample clips IG/YT/TikTok, longfo
 Platform links bottom.
 Hamburger only About, Other works, Pipeline Application (mdIngest), Submit.
 Mocks: mocks/shutri-homepage-functional.html, mocks/shutri-hamburger-menu.html
-Submission destination: Brownie@muse.ai
+Submission destination: bownie@muse.ai
 Repo: shutri, NOT deepDive/mdIngest. Specs/mocks live shutri defect-specs/ + mocks/.
 
 
@@ -16,7 +16,7 @@ Repo: shutri, NOT deepDive/mdIngest. Specs/mocks live shutri defect-specs/ + moc
   - Removed Architecture section, pipeline screenshots (`MD²`/`DDMA`), duplicate links, `github.com/ashutoshmjain/ddma` 404, and GitHub Issues login flow.
   - Hero + two-column `What you do` / `What we do` overview.
   - Episode 250 (`250: What Exactly is Infinity?`) example card with verified Spotify podcast, YouTube longform, Instagram/YouTube/TikTok sample clips, and Spotify longform links.
-  - Visitor submission form (`name`, `email`, `paper title`, `paper URL`, `abstract`) emailing `Brownie@muse.ai` via `mailto:` + inline confirmation & 1-click copy-email fallback; no GitHub login/issues.
+  - Visitor submission form (`name`, `email`, `paper title`, `paper URL`, `abstract`) emailing `bownie@muse.ai` via `mailto:` + inline confirmation & 1-click copy-email fallback; no GitHub login/issues.
   - Bottom `Find us` platform links.
   - Hamburger drawer trimmed to `About`, `Other works` (`gita`, `mahabharata`, `maholvi`), `Pipeline Application` (`mdIngest`), and `Submit Research Paper` CTA.
 - Updated `test/test_portal.js` for the redesigned portal; verified static HTML invariants, `node --check` JS syntax, and HTTP 200 on all 8 key external links and local assets.
