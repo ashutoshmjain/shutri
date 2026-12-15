@@ -6,11 +6,12 @@ labels: "submission, research, triage"
 ---
 
 ### Research Submission
-- **Submitted by:** 
+- **Your name, Twitter handle, or Nostr npub:** 
 - **Research title:** 
 - **Research link:** 
 
 ### Core idea
+<!-- Current scope: physics, mathematics, and economics / digital assets. Outside that? Explain how it connects. -->
 
 
 ---

@@ -106,12 +106,13 @@
                 <div class="submission-header">
                     <h2 class="submission-title">Submit your research</h2>
                     <p class="submission-subtitle">Independent thinkers welcome. Blog, essay, notes, or paper &mdash; no formal publication required.</p>
+                    <p class="submission-scope"><strong>Current scope: physics, mathematics, and economics / digital assets.</strong> Outside that? Use Core idea to say how it connects. Attention is scarce; we cannot produce everything.</p>
                 </div>
 
                 <form id="native-intake-form" onsubmit="handleNativeSubmission(event)" class="intake-form">
                     <div class="form-grid">
                         <div class="form-group">
-                            <label for="submitter-name">Your name or handle *</label>
+                            <label for="submitter-name">Your name, Twitter handle, or Nostr npub *</label>
                             <input type="text" id="submitter-name" name="name" required placeholder="e.g., Maya Patel or @independent_thinker">
                         </div>
 
@@ -413,7 +414,7 @@
             const issueTitle = `[Submission] ${title}`;
             const body = [
                 `### Research Submission`,
-                `- **Submitted by:** ${name}`,
+                `- **Your name, Twitter handle, or Nostr npub:** ${name}`,
                 `- **Research title:** ${title}`,
                 `- **Research link:** ${url}`,
                 ``,
