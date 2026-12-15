@@ -1,42 +1,17 @@
 ---
-name: "🔬 Research Intake Submission"
-about: "Submit a research paper, article, thread, or theory for Shutri AI + Human peer review and SMS media publication."
-title: "[INTAKE] Research Submission: <Research Title>"
-labels: "mempool, research-intake"
-assignees: "ashutoshmjain"
+name: "Research Submission"
+about: "Submit a blog post, essay, notes, or paper for Shutri triage."
+title: "[Submission] "
+labels: "submission, research, triage"
 ---
 
-## 📌 Research Overview
-- **Research Title:** 
-- **Primary Authors / Sources:** 
-- **Source URL(s):** 
-- **Code / Supplemental Repo (Optional):** 
+### Research Submission
+- **Submitted by:** 
+- **Research title:** 
+- **Research link:** 
+
+### Core idea
+
 
 ---
-
-## 🎯 Core Thesis & Key Insights
-Provide a concise summary of the core thesis, key findings, and theoretical framework.
-- **Thesis Statement:** 
-- **Key Concepts:** 
-  1. 
-  2. 
-  3. 
-
----
-
-## 🧮 Mathematical & Technical Rigor (KaTeX)
-List any mathematical proofs, formulas, or formal definitions that require KaTeX hardening ($inline$ or $$display$$).
-- **Key Equations / Formulas:**
-
----
-
-## 🎧 Media & Syndication Targets
-- [x] **Text Article:** `deepDive/src/` (mdBook PWA Ledger)
-- [x] **Audio Podcast:** NotebookLM / Spotify / Apple / Fountain
-- [x] **Square Video (740x740):** DDMA / YouTube / Instagram / TikTok / Nostr (<20MB)
-
----
-
-## 🛡️ License & Safety Self-Declaration
-- [x] I confirm that this research contains NO private, confidential, or copyrighted material.
-- [x] I agree that all review notes, audio overviews, and visual assets will be published under **CC BY-SA 4.0**.
+_Public issue: do not include private email/npub unless you want it public; follow-up happens in issue comments by default. No warranty: submission does not guarantee review, publication, or production._

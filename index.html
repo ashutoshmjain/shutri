@@ -52,8 +52,8 @@
         <section class="two-col-grid" aria-label="How Shutri works">
             <div class="functional-card">
                 <span class="section-label">WHAT YOU DO</span>
-                <h2 class="functional-card-title">Send us your published paper.</h2>
-                <p class="functional-card-body">Share your paper URL, abstract, and email below. No GitHub login or account needed &mdash; all communication happens over email.</p>
+                <h2 class="functional-card-title">Open a prefilled GitHub issue with your work.</h2>
+                <p class="functional-card-body">Share your blog, essay, notes, or paper link below. Your work does not need to live on GitHub &mdash; you only need a free GitHub account to review and submit the public issue.</p>
             </div>
             <div class="functional-card">
                 <span class="section-label">WHAT WE DO</span>
@@ -98,14 +98,14 @@
             </div>
         </section>
 
-        <!-- Research Submission Section (Emails bownie@muse.ai — No GitHub Login) -->
+        <!-- Research Submission Section (Prefilled GitHub Issue — Public, No Warranty) -->
         <section class="submission-section" id="submission-section">
             <span class="section-label">SUBMIT RESEARCH</span>
 
             <div class="submission-card">
                 <div class="submission-header">
-                    <h2 class="submission-title">Share your writing, notes, or paper</h2>
-                    <p class="submission-subtitle">Independent thinkers welcome &mdash; blog posts, essays, notes, or papers. No formal publication or GitHub login required. Submissions go directly to <code>bownie@muse.ai</code> and all follow-up happens over email.</p>
+                    <h2 class="submission-title">Submit your research</h2>
+                    <p class="submission-subtitle">Independent thinkers welcome. Blog, essay, notes, or paper &mdash; no formal publication required.</p>
                 </div>
 
                 <form id="native-intake-form" onsubmit="handleNativeSubmission(event)" class="intake-form">
@@ -116,42 +116,50 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="submitter-email">Your email *</label>
-                            <input type="email" id="submitter-email" name="email" required placeholder="you@example.com">
+                            <label for="research-title">Research title *</label>
+                            <input type="text" id="research-title" name="title" required placeholder="Working title">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="research-title">Title *</label>
-                            <input type="text" id="research-title" name="title" required placeholder="e.g., Why Small Context Models Beat Huge Prompts">
-                        </div>
-
-                        <div class="form-group span-full">
-                            <label for="research-url">Link to your blog, notes, or paper *</label>
+                            <label for="research-url">Research link *</label>
                             <input type="url" id="research-url" name="url" required placeholder="https://yourblog.com/post, Substack, Google Doc, or arXiv link">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="research-abstract">Core idea / notes *</label>
-                            <textarea id="research-abstract" name="abstract" rows="5" required placeholder="What are you exploring, arguing, or questioning? Informal notes and independent work welcome..."></textarea>
+                            <label for="research-abstract">Core idea *</label>
+                            <textarea id="research-abstract" name="abstract" rows="5" required placeholder="What is the idea, in plain words?"></textarea>
                         </div>
                     </div>
 
-                    <!-- Email Submission Confirmation Panel -->
+                    <div class="submission-warning" role="note">
+                        <strong>Public issue:</strong> name, title, link, and core idea will be public. Do not paste private email/npub unless you want it public; reply in issue comments by default. <strong>No warranty:</strong> submission does not guarantee review, publication, or production.
+                    </div>
+
+                    <p class="submission-github-note">
+                        The button below asks you to sign in to GitHub and opens a prefilled issue in the <a href="https://github.com/ashutoshmjain/shutri" target="_blank" rel="noopener noreferrer">shutri repo</a>. Your research does not need to live on GitHub&mdash;you only need a GitHub account to submit it.
+                    </p>
+
+                    <!-- GitHub Issue Confirmation Panel -->
                     <div id="submission-confirmation" class="submission-confirmation" style="display: none;" role="status" aria-live="polite">
-                        <div class="confirm-title">✓ Ready to send to <strong>bownie@muse.ai</strong></div>
-                        <p class="confirm-desc">Your email client should open with your paper details pre-filled. If it didn&rsquo;t open automatically, use the button below or copy the message into your email app.</p>
+                        <div class="confirm-title">✓ Prefilled GitHub issue ready in <strong>ashutoshmjain/shutri</strong></div>
+                        <p class="confirm-desc">Review your details on GitHub and click <strong>Create</strong> to submit. If a new tab didn&rsquo;t open automatically, use the button below or copy the formatted issue text.</p>
                         <div class="confirm-actions">
-                            <a id="confirm-mailto-link" href="mailto:bownie@muse.ai" class="btn-confirm-primary">Open Email Client (bownie@muse.ai) ↗</a>
-                            <button type="button" id="confirm-copy-btn" class="btn-confirm-secondary" onclick="copySubmissionText(this)">Copy Email Text</button>
+                            <a id="confirm-github-link" href="https://github.com/ashutoshmjain/shutri/issues/new" target="_blank" rel="noopener noreferrer" class="btn-confirm-primary">Open Prefilled GitHub Issue ↗</a>
+                            <button type="button" id="confirm-copy-btn" class="btn-confirm-secondary" onclick="copySubmissionText(this)">Copy Issue Text</button>
                         </div>
                     </div>
 
                     <div class="form-actions">
                         <button type="submit" id="submit-btn" class="btn-submit-form">
-                            <span>Submit Research Paper</span>
+                            <span>Open prefilled GitHub issue</span>
                             <span class="btn-arrow">→</span>
                         </button>
                     </div>
+
+                    <p class="submission-fallback-note">
+                        No GitHub? <a href="https://github.com/signup" target="_blank" rel="noopener noreferrer">Create a free account</a>, or ask a collaborator to submit and credit you.
+                    </p>
+                    <p class="submission-labels-note">Labels: <code>submission</code> &middot; <code>research</code> &middot; <code>triage</code></p>
                 </form>
             </div>
         </section>
@@ -199,7 +207,7 @@
                 <p>You share your paper, blog post, or notes &mdash; no formal publication required. We turn it into a NotebookLM podcast, infographic clips, and a longform film, all open source.</p>
 
                 <h4>How it works</h4>
-                <p>Send us your link, core idea, and email address via the submission form (delivered to <code>bownie@muse.ai</code>). All follow-up happens over email &mdash; no GitHub login or special accounts required.</p>
+                <p>Fill out the submission form to open a prefilled public GitHub issue in <a href="https://github.com/ashutoshmjain/shutri" target="_blank" rel="noopener noreferrer">ashutoshmjain/shutri</a> (labels: <code>submission</code>, <code>research</code>, <code>triage</code>). Your research does not need to live on GitHub, and all follow-up happens in public issue comments. No warranty of review, publication, or production.</p>
 
                 <h4>Open-source pipeline</h4>
                 <p>The entire production pipeline is open source and maintained in <a href="https://github.com/ashutoshmjain/mdIngest" target="_blank" rel="noopener noreferrer">mdIngest</a>.</p>
@@ -335,7 +343,8 @@
 
     <script>
         const DIRECT_NOTEBOOK_URL = "https://notebooklm.google.com/notebook/423ab1b2-3722-4e3f-875c-3ea1606ef4fc/preview";
-        const SUBMISSION_EMAIL = "bownie@muse.ai";
+        const GITHUB_ISSUES_NEW_URL = "https://github.com/ashutoshmjain/shutri/issues/new";
+        const SUBMISSION_LABELS = "submission,research,triage";
         let lastPreparedSubmissionText = "";
 
         function isMobileDevice() {
@@ -400,44 +409,44 @@
             }
         }
 
-        function buildSubmissionMailto(name, email, title, url, abstractText) {
-            const subject = `[Shutri Paper Submission] ${title}`;
+        function buildGitHubIssueUrl(name, title, url, abstractText) {
+            const issueTitle = `[Submission] ${title}`;
             const body = [
-                `Paper Title: ${title}`,
-                `Published Paper URL: ${url}`,
-                `Submitted By: ${name}`,
-                `Reply Email: ${email}`,
+                `### Research Submission`,
+                `- **Submitted by:** ${name}`,
+                `- **Research title:** ${title}`,
+                `- **Research link:** ${url}`,
                 ``,
-                `Abstract / Core Thesis:`,
+                `### Core idea`,
                 abstractText,
                 ``,
                 `---`,
-                `Submitted via shutri.com (all communication via email)`
+                `_Public submission via shutri.com. Reply in issue comments by default. No warranty of review, publication, or production._`
             ].join('\n');
-            lastPreparedSubmissionText = `To: ${SUBMISSION_EMAIL}\nSubject: ${subject}\n\n${body}`;
-            return `mailto:${SUBMISSION_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            lastPreparedSubmissionText = `${issueTitle}\n\n${body}`;
+            const params = new URLSearchParams({
+                template: 'research_submission.md',
+                labels: SUBMISSION_LABELS,
+                title: issueTitle,
+                body: body
+            });
+            return `${GITHUB_ISSUES_NEW_URL}?${params.toString()}`;
         }
 
         function handleNativeSubmission(e) {
             e.preventDefault();
             const name = (document.getElementById('submitter-name').value || '').trim();
-            const email = (document.getElementById('submitter-email').value || '').trim();
             const title = (document.getElementById('research-title').value || '').trim();
             const url = (document.getElementById('research-url').value || '').trim();
             const abstractText = (document.getElementById('research-abstract').value || '').trim();
 
-            const mailtoUrl = buildSubmissionMailto(name, email, title, url, abstractText);
+            const issueUrl = buildGitHubIssueUrl(name, title, url, abstractText);
             const confirmBox = document.getElementById('submission-confirmation');
-            const mailtoLink = document.getElementById('confirm-mailto-link');
-            if (mailtoLink) mailtoLink.href = mailtoUrl;
+            const ghLink = document.getElementById('confirm-github-link');
+            if (ghLink) ghLink.href = issueUrl;
             if (confirmBox) confirmBox.style.display = 'block';
 
-            // Trigger visitor's email client to bownie@muse.ai (no GitHub login/issues)
-            try {
-                window.location.href = mailtoUrl;
-            } catch (err) {
-                // Fallback link remains visible inside #submission-confirmation
-            }
+            window.open(issueUrl, '_blank', 'noopener,noreferrer');
         }
 
         function copySubmissionText(btn) {
@@ -449,7 +458,7 @@
                     setTimeout(() => { btn.textContent = orig; }, 2000);
                 });
             } else {
-                prompt('Copy submission email:', lastPreparedSubmissionText);
+                prompt('Copy submission text:', lastPreparedSubmissionText);
             }
         }
     </script>
