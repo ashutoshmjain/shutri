@@ -90,11 +90,10 @@
                         </span>
                     </span>
                 </div>
-                <a href="https://open.spotify.com/show/7doWf0GON9JsG6r8igc7RE" target="_blank" rel="noopener noreferrer" class="example-link-tile">
+                <div class="example-link-tile example-link-tile-muted" id="example-spotify-video" title="Spotify video episode URL pending">
                     <span class="example-link-icon">🎧</span>
-                    <span class="example-link-text"><strong>Longform &middot; Spotify</strong><small>Video &amp; audio show</small></span>
-                    <span class="example-link-arrow">↗</span>
-                </a>
+                    <span class="example-link-text"><strong>Longform &middot; Spotify</strong><small>Spotify video link coming soon</small></span>
+                </div>
             </div>
         </section>
 
@@ -104,35 +103,35 @@
 
             <div class="submission-card">
                 <div class="submission-header">
-                    <h2 class="submission-title">Submit your published paper</h2>
-                    <p class="submission-subtitle">Submissions go directly to <code>Brownie@muse.ai</code>. All follow-up happens over email &mdash; no GitHub login required.</p>
+                    <h2 class="submission-title">Share your writing, notes, or paper</h2>
+                    <p class="submission-subtitle">Independent thinkers welcome &mdash; blog posts, essays, notes, or papers. No formal publication or GitHub login required. Submissions go directly to <code>Brownie@muse.ai</code> and all follow-up happens over email.</p>
                 </div>
 
                 <form id="native-intake-form" onsubmit="handleNativeSubmission(event)" class="intake-form">
                     <div class="form-grid">
                         <div class="form-group">
-                            <label for="submitter-name">Your name *</label>
-                            <input type="text" id="submitter-name" name="name" required placeholder="e.g., Dr. Alice Vance">
+                            <label for="submitter-name">Your name or handle *</label>
+                            <input type="text" id="submitter-name" name="name" required placeholder="e.g., Maya Patel or @independent_thinker">
                         </div>
 
                         <div class="form-group">
                             <label for="submitter-email">Your email *</label>
-                            <input type="email" id="submitter-email" name="email" required placeholder="you@university.edu">
+                            <input type="email" id="submitter-email" name="email" required placeholder="you@example.com">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="research-title">Paper title *</label>
-                            <input type="text" id="research-title" name="title" required placeholder="e.g., Quantum Memory Limits in Distributed Consensus">
+                            <label for="research-title">Title *</label>
+                            <input type="text" id="research-title" name="title" required placeholder="e.g., Why Small Context Models Beat Huge Prompts">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="research-url">Published paper URL *</label>
-                            <input type="url" id="research-url" name="url" required placeholder="https://arxiv.org/abs/... or https://doi.org/...">
+                            <label for="research-url">Link to your blog, notes, or paper *</label>
+                            <input type="url" id="research-url" name="url" required placeholder="https://yourblog.com/post, Substack, Google Doc, or arXiv link">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="research-abstract">Abstract / core thesis *</label>
-                            <textarea id="research-abstract" name="abstract" rows="5" required placeholder="Briefly share your core findings and thesis..."></textarea>
+                            <label for="research-abstract">Core idea / notes *</label>
+                            <textarea id="research-abstract" name="abstract" rows="5" required placeholder="What are you exploring, arguing, or questioning? Informal notes and independent work welcome..."></textarea>
                         </div>
                     </div>
 
@@ -167,9 +166,9 @@
                     <a href="https://www.instagram.com/shutoshabot/" target="_blank" rel="noopener noreferrer" class="social-pill pill-instagram">Instagram</a>
                     <a href="https://www.tiktok.com/@shutoshabot" target="_blank" rel="noopener noreferrer" class="social-pill pill-tiktok">TikTok</a>
                     <a href="https://fountain.fm/show/7LBvZT6ffpGyubvk8aSF" target="_blank" rel="noopener noreferrer" class="social-pill pill-fountain">Fountain.fm</a>
-                    <span class="social-pill social-pill-muted" title="LinkedIn channel">LinkedIn</span>
-                    <span class="social-pill social-pill-muted" title="X channel">X</span>
-                    <span class="social-pill social-pill-muted" title="Nostr relays">Nostr</span>
+                    <span class="social-pill social-pill-muted" title="LinkedIn URL pending">LinkedIn</span>
+                    <span class="social-pill social-pill-muted" title="X URL pending">X</span>
+                    <a href="https://primal.net/shutosha" target="_blank" rel="noopener noreferrer" class="social-pill pill-nostr">Nostr</a>
                 </div>
             </div>
 
@@ -192,20 +191,20 @@
             </div>
             <div class="modal-body about-modal-content">
                 <div class="about-lead-box">
-                    You submit your published paper. We turn it into a NotebookLM podcast, infographic clips, and a longform film &mdash; all open source.
+                    &ldquo;Artificial intelligence has made generating knowledge cheap. The bottleneck is no longer new research &mdash; <strong>it is human attention to review, verify, and organize it.</strong>&rdquo;
                 </div>
 
+                <h4>What we do</h4>
+                <p>You share your paper, blog post, or notes &mdash; no formal publication required. We turn it into a NotebookLM podcast, infographic clips, and a longform film, all open source.</p>
+
                 <h4>How it works</h4>
-                <p>Send us your published paper URL, abstract, and email address via the submission form (delivered to <code>Brownie@muse.ai</code>). All follow-up happens over email &mdash; no GitHub login or special accounts required.</p>
+                <p>Send us your link, core idea, and email address via the submission form (delivered to <code>Brownie@muse.ai</code>). All follow-up happens over email &mdash; no GitHub login or special accounts required.</p>
 
                 <h4>Open-source pipeline</h4>
                 <p>The entire production pipeline is open source and maintained in <a href="https://github.com/ashutoshmjain/mdIngest" target="_blank" rel="noopener noreferrer">mdIngest</a>.</p>
             </div>
             <div class="modal-actions">
-                <button class="btn-modal-action primary" onclick="closeAboutModal()">
-                    <span>Got it</span>
-                </button>
-                <button class="btn-modal-action secondary" onclick="closeAboutModal(); scrollToSubmissionForm();">
+                <button class="btn-modal-action primary" onclick="closeAboutModal(); scrollToSubmissionForm();">
                     <span>Submit Research Paper &rarr;</span>
                 </button>
             </div>

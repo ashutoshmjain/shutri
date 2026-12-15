@@ -46,6 +46,9 @@ function runStaticHtmlChecks(indexPath) {
         'https://mahabharata.shutri.com',
         'https://maholvi.shutri.com',
         'https://github.com/ashutoshmjain/mdIngest',
+        'https://primal.net/shutosha',
+        'No formal publication',
+        'human attention to review, verify, and organize it',
         'id="submitter-email"',
     ];
     for (const needle of mustHave) {
@@ -62,6 +65,9 @@ function runStaticHtmlChecks(indexPath) {
         'github.com/ashutoshmjain/shutri/issues/new',
         'assets/apps/shutri-md2-app.png',
         'assets/apps/shutri-ddma-app.png',
+        'Dr. Alice Vance',
+        'you@university.edu',
+        '<span>Got it</span>',
     ];
     for (const forbidden of mustNotHave) {
         if (html.includes(forbidden)) {
