@@ -41,11 +41,14 @@ function runStaticHtmlChecks(indexPath) {
         '250: What Exactly is Infinity?',
         'https://open.spotify.com/episode/1sUNnANbczGUpY8os0i03z',
         'https://www.youtube.com/watch?v=0rs7RP2Letw',
-        'Brownie@muse.ai',
+        'bownie@muse.ai',
         'https://gita.shutri.com',
         'https://mahabharata.shutri.com',
         'https://maholvi.shutri.com',
         'https://github.com/ashutoshmjain/mdIngest',
+        'https://open.spotify.com/episode/0tYSCfn4RGjzrtFw6kCzeu',
+        'https://www.linkedin.com/in/ashutoshmjain/',
+        'https://x.com/ashutoshmjain',
         'https://primal.net/shutosha',
         'No formal publication',
         'human attention to review, verify, and organize it',
@@ -68,13 +71,15 @@ function runStaticHtmlChecks(indexPath) {
         'Dr. Alice Vance',
         'you@university.edu',
         '<span>Got it</span>',
+        'Brownie@muse.ai',
+        'brownie@muse.ai',
     ];
     for (const forbidden of mustNotHave) {
         if (html.includes(forbidden)) {
             throw new Error(`Forbidden legacy content still present in index.html: ${forbidden}`);
         }
     }
-    console.log('  ✅ Static HTML invariants passed (top nav, Example 250, Brownie@muse.ai, no Slopcast/Arch/DDMA404/GitHub issues).');
+    console.log('  ✅ Static HTML invariants passed (top nav, Example 250, bownie@muse.ai, no Slopcast/Arch/DDMA404/GitHub issues).');
 }
 
 async function runHardwareMatchedPortalTests() {
@@ -152,7 +157,7 @@ async function runHardwareMatchedPortalTests() {
             await new Promise(r => setTimeout(r, 600));
             console.log(`  ✅ [${dev.name}] Hamburger menu verified (About, Other works, Pipeline Application, Submit).`);
 
-            // 3. Visitor submission form -> Brownie@muse.ai mailto confirmation (no GitHub login)
+            // 3. Visitor submission form -> bownie@muse.ai mailto confirmation (no GitHub login)
             await page.type('#submitter-name', 'Dr. Alice Vance');
             await page.type('#submitter-email', 'alice@example.edu');
             await page.type('#research-title', 'Quantum Memory Test');
@@ -182,13 +187,13 @@ async function runHardwareMatchedPortalTests() {
                 visible: document.getElementById('submission-confirmation').style.display === 'block',
                 href: document.getElementById('confirm-mailto-link').getAttribute('href') || '',
             }));
-            if (!sub.visible || !sub.href.startsWith('mailto:Brownie@muse.ai?')) {
+            if (!sub.visible || !sub.href.startsWith('mailto:bownie@muse.ai?')) {
                 throw new Error(`Submission confirmation failed: ${JSON.stringify(sub)}`);
             }
             if (!sub.href.includes('alice%40example.edu') || !sub.href.includes('Quantum%20Memory%20Test')) {
                 throw new Error(`Mailto payload missing fields: ${sub.href}`);
             }
-            console.log(`  ✅ [${dev.name}] Form submission builds Brownie@muse.ai email cleanly (no GitHub login).\n`);
+            console.log(`  ✅ [${dev.name}] Form submission builds bownie@muse.ai email cleanly (no GitHub login).\n`);
         } catch (err) {
             console.error(`  ❌ [${dev.name}] FAILURE:`, err.message, '\n');
             overallSuccess = false;

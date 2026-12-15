@@ -90,21 +90,22 @@
                         </span>
                     </span>
                 </div>
-                <div class="example-link-tile example-link-tile-muted" id="example-spotify-video" title="Spotify video episode URL pending">
+                <a href="https://open.spotify.com/episode/0tYSCfn4RGjzrtFw6kCzeu" target="_blank" rel="noopener noreferrer" class="example-link-tile" id="example-spotify-video">
                     <span class="example-link-icon">🎧</span>
-                    <span class="example-link-text"><strong>Longform &middot; Spotify</strong><small>Spotify video link coming soon</small></span>
-                </div>
+                    <span class="example-link-text"><strong>Longform &middot; Spotify</strong><small>Watch video episode</small></span>
+                    <span class="example-link-arrow">↗</span>
+                </a>
             </div>
         </section>
 
-        <!-- Research Submission Section (Emails Brownie@muse.ai — No GitHub Login) -->
+        <!-- Research Submission Section (Emails bownie@muse.ai — No GitHub Login) -->
         <section class="submission-section" id="submission-section">
             <span class="section-label">SUBMIT RESEARCH</span>
 
             <div class="submission-card">
                 <div class="submission-header">
                     <h2 class="submission-title">Share your writing, notes, or paper</h2>
-                    <p class="submission-subtitle">Independent thinkers welcome &mdash; blog posts, essays, notes, or papers. No formal publication or GitHub login required. Submissions go directly to <code>Brownie@muse.ai</code> and all follow-up happens over email.</p>
+                    <p class="submission-subtitle">Independent thinkers welcome &mdash; blog posts, essays, notes, or papers. No formal publication or GitHub login required. Submissions go directly to <code>bownie@muse.ai</code> and all follow-up happens over email.</p>
                 </div>
 
                 <form id="native-intake-form" onsubmit="handleNativeSubmission(event)" class="intake-form">
@@ -137,10 +138,10 @@
 
                     <!-- Email Submission Confirmation Panel -->
                     <div id="submission-confirmation" class="submission-confirmation" style="display: none;" role="status" aria-live="polite">
-                        <div class="confirm-title">✓ Ready to send to <strong>Brownie@muse.ai</strong></div>
+                        <div class="confirm-title">✓ Ready to send to <strong>bownie@muse.ai</strong></div>
                         <p class="confirm-desc">Your email client should open with your paper details pre-filled. If it didn&rsquo;t open automatically, use the button below or copy the message into your email app.</p>
                         <div class="confirm-actions">
-                            <a id="confirm-mailto-link" href="mailto:Brownie@muse.ai" class="btn-confirm-primary">Open Email Client (Brownie@muse.ai) ↗</a>
+                            <a id="confirm-mailto-link" href="mailto:bownie@muse.ai" class="btn-confirm-primary">Open Email Client (bownie@muse.ai) ↗</a>
                             <button type="button" id="confirm-copy-btn" class="btn-confirm-secondary" onclick="copySubmissionText(this)">Copy Email Text</button>
                         </div>
                     </div>
@@ -166,8 +167,8 @@
                     <a href="https://www.instagram.com/shutoshabot/" target="_blank" rel="noopener noreferrer" class="social-pill pill-instagram">Instagram</a>
                     <a href="https://www.tiktok.com/@shutoshabot" target="_blank" rel="noopener noreferrer" class="social-pill pill-tiktok">TikTok</a>
                     <a href="https://fountain.fm/show/7LBvZT6ffpGyubvk8aSF" target="_blank" rel="noopener noreferrer" class="social-pill pill-fountain">Fountain.fm</a>
-                    <span class="social-pill social-pill-muted" title="LinkedIn URL pending">LinkedIn</span>
-                    <span class="social-pill social-pill-muted" title="X URL pending">X</span>
+                    <a href="https://www.linkedin.com/in/ashutoshmjain/" target="_blank" rel="noopener noreferrer" class="social-pill pill-linkedin">LinkedIn</a>
+                    <a href="https://x.com/ashutoshmjain" target="_blank" rel="noopener noreferrer" class="social-pill pill-x">X</a>
                     <a href="https://primal.net/shutosha" target="_blank" rel="noopener noreferrer" class="social-pill pill-nostr">Nostr</a>
                 </div>
             </div>
@@ -198,7 +199,7 @@
                 <p>You share your paper, blog post, or notes &mdash; no formal publication required. We turn it into a NotebookLM podcast, infographic clips, and a longform film, all open source.</p>
 
                 <h4>How it works</h4>
-                <p>Send us your link, core idea, and email address via the submission form (delivered to <code>Brownie@muse.ai</code>). All follow-up happens over email &mdash; no GitHub login or special accounts required.</p>
+                <p>Send us your link, core idea, and email address via the submission form (delivered to <code>bownie@muse.ai</code>). All follow-up happens over email &mdash; no GitHub login or special accounts required.</p>
 
                 <h4>Open-source pipeline</h4>
                 <p>The entire production pipeline is open source and maintained in <a href="https://github.com/ashutoshmjain/mdIngest" target="_blank" rel="noopener noreferrer">mdIngest</a>.</p>
@@ -334,7 +335,7 @@
 
     <script>
         const DIRECT_NOTEBOOK_URL = "https://notebooklm.google.com/notebook/423ab1b2-3722-4e3f-875c-3ea1606ef4fc/preview";
-        const SUBMISSION_EMAIL = "Brownie@muse.ai";
+        const SUBMISSION_EMAIL = "bownie@muse.ai";
         let lastPreparedSubmissionText = "";
 
         function isMobileDevice() {
@@ -431,7 +432,7 @@
             if (mailtoLink) mailtoLink.href = mailtoUrl;
             if (confirmBox) confirmBox.style.display = 'block';
 
-            // Trigger visitor's email client to Brownie@muse.ai (no GitHub login/issues)
+            // Trigger visitor's email client to bownie@muse.ai (no GitHub login/issues)
             try {
                 window.location.href = mailtoUrl;
             } catch (err) {
