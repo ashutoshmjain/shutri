@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Shutri &mdash; A Reference Architecture for Open Peer Review</title>
-    <meta name="description" content="In the AI era, the bottleneck is no longer new research—it is human attention to review, verify, and organize knowledge. Shutri is an open reference architecture for decentralized peer review.">
-    
+    <title>Shutri &mdash; Submit Your Published Paper</title>
+    <meta name="description" content="You submit your published paper. We turn it into a podcast, infographic clips, and a longform film. All open source.">
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="shortcut icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -19,175 +19,136 @@
 </head>
 <body>
     <div class="page-container">
-        <!-- Site Header & Top Navigation Bar (Both Desktop & Mobile) -->
+        <!-- Site Header & Top Navigation Bar (Desktop & Mobile) -->
         <header class="site-header">
             <div class="brand-group">
                 <a href="#" class="brand-wordmark" title="Shutri Home">S H U T R I</a>
                 <span class="brand-byline">Information + Attention = Knowledge</span>
             </div>
 
-            <!-- Desktop Nav Links -->
-            <nav class="desktop-nav">
+            <!-- Desktop Nav Links (Publication, Public Notebook, Infographics) -->
+            <nav class="desktop-nav" aria-label="Primary navigation">
                 <a href="https://deepdive.shutri.com" target="_blank" rel="noopener noreferrer" class="nav-tab-link">PUBLICATION</a>
+                <a href="#" onclick="handleNotebookClick(event)" class="nav-tab-link">PUBLIC NOTEBOOK</a>
                 <a href="https://deepdive.shutri.com/ddma/docs/index.html" target="_blank" rel="noopener noreferrer" class="nav-tab-link">INFOGRAPHICS</a>
-                <a href="#" onclick="handleNotebookClick(event)" class="nav-tab-link">NOTEBOOKLM</a>
-                <a href="https://deepdive.shutri.com/ddma/docs/index.html?mode=audio" target="_blank" rel="noopener noreferrer" class="nav-tab-link">SLOPCAST</a>
             </nav>
 
-            <!-- Universal Menu Trigger (Both Desktop and Mobile) -->
-            <button class="universal-menu-trigger" onclick="toggleMobileMenu()" aria-label="Open menu drawer">
+            <!-- Universal Menu Trigger (Desktop and Mobile) -->
+            <button class="universal-menu-trigger" id="menu-trigger-btn" onclick="toggleMobileMenu()" aria-label="Open menu drawer">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
         </header>
 
         <!-- Hero Section -->
         <section class="hero-section">
-            <h1 class="hero-title">A reference architecture for open peer review.</h1>
+            <h1 class="hero-title">You submit your published paper.</h1>
             <div class="accent-divider"></div>
             <p class="hero-tagline">
-                In the AI era, the bottleneck is no longer new research—it is human attention to review, verify, and organize knowledge. Shutri is a reference architecture built to democratize open peer review.
+                We turn it into a podcast, infographic clips, and a longform film. All open source.
             </p>
         </section>
 
-        <!-- Temple Architecture Section (Dual-Layered Roof + 3 Pillars) -->
-        <section class="arch-section" id="arch">
-            <span class="section-label">THE ARCHITECTURE</span>
-
-            <div class="arch-temple-wrap">
-                <!-- Dual-Layered Roof Group -->
-                <div class="arch-roof-stack">
-                    <!-- Roof Layer 1 (Apex): Google NotebookLM -->
-                    <a href="#" onclick="handleNotebookClick(event)" class="arch-roof-card apex-roof">
-                        <div class="roof-badge-col">
-                            <span class="roof-badge badge-apex">APEX &bull; FINAL PRODUCT</span>
-                        </div>
-                        <div class="roof-content-row">
-                            <div class="roof-icon-box">📓</div>
-                            <div class="roof-text-box">
-                                <div class="roof-title">Google NotebookLM</div>
-                                <div class="roof-desc">Interactive DeepMind AI Knowledgebase &mdash; Question, cross-examine, and verify findings across all accumulated research episodes.</div>
-                            </div>
-                            <div class="roof-action-arrow">↗</div>
-                        </div>
-                    </a>
-
-                    <!-- Roof Layer 2 (Main Roof): deepDive Publication -->
-                    <a href="https://deepdive.shutri.com" target="_blank" rel="noopener noreferrer" class="arch-roof-card main-roof">
-                        <div class="roof-badge-col">
-                            <span class="roof-badge badge-ref">REFERENCE IMPLEMENTATION</span>
-                        </div>
-                        <div class="roof-content-row">
-                            <div class="roof-icon-box">🧭</div>
-                            <div class="roof-text-box">
-                                <div class="roof-title">deepDive Publication</div>
-                                <div class="roof-desc">A complete working deployment: automated markdown ingestion, offline PWA registry, and locked 740&times;740 infographics.</div>
-                            </div>
-                            <div class="roof-action-arrow">→</div>
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Three Supporting Pillars Row (Harmonized 2-Line Stacks with Separators) -->
-                <div class="arch-cards-row">
-                    <span class="arch-flow-arrow arrow-1">→</span>
-                    <span class="arch-flow-arrow arrow-2">→</span>
-
-                    <!-- Pillar 01: Ingestion Card -->
-                    <a href="https://github.com/ashutoshmjain/mdIngest" target="_blank" rel="noopener noreferrer" class="arch-mini-card">
-                        <span class="arch-card-heading">01 &bull; INGESTION</span>
-                        <div class="arch-card-icon">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                        </div>
-                        <div class="arch-stack-list">
-                            <div class="stack-line">mdIngest │ mdBook │</div>
-                            <div class="stack-line">PWA</div>
-                        </div>
-                    </a>
-
-                    <!-- Pillar 02: Knowledge Card -->
-                    <a href="https://github.com/ashutoshmjain/shutri" target="_blank" rel="noopener noreferrer" class="arch-mini-card">
-                        <span class="arch-card-heading">02 &bull; KNOWLEDGE</span>
-                        <div class="arch-card-icon">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-                        </div>
-                        <div class="arch-stack-list">
-                            <div class="stack-line">Mempool │ Template │</div>
-                            <div class="stack-line">Chain</div>
-                        </div>
-                    </a>
-
-                    <!-- Pillar 03: Dissemination Card -->
-                    <a href="https://github.com/ashutoshmjain/ddma" target="_blank" rel="noopener noreferrer" class="arch-mini-card">
-                        <span class="arch-card-heading">03 &bull; DISSEMINATION</span>
-                        <div class="arch-card-icon">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-                        </div>
-                        <div class="arch-stack-list">
-                            <div class="stack-line">DDMA │ Mosaic │</div>
-                            <div class="stack-line">Infographics</div>
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Foundation Base Loop -->
-                <div class="arch-bottom-loop">
-                    <span class="loop-line"></span>
-                    <span>ACCUMULATED KNOWLEDGE SUBSTRATE</span>
-                    <span class="loop-line"></span>
-                </div>
+        <!-- Two-Column Functional Overview -->
+        <section class="two-col-grid" aria-label="How Shutri works">
+            <div class="functional-card">
+                <span class="section-label">WHAT YOU DO</span>
+                <h2 class="functional-card-title">Send us your published paper.</h2>
+                <p class="functional-card-body">Share your paper URL, abstract, and email below. No GitHub login or account needed &mdash; all communication happens over email.</p>
+            </div>
+            <div class="functional-card">
+                <span class="section-label">WHAT WE DO</span>
+                <h2 class="functional-card-title">NotebookLM podcast &rarr; infographic clips &rarr; longform film.</h2>
+                <p class="functional-card-body">We produce a full audio deep dive, short visual clips for social feeds, and a longform film &mdash; all open source.</p>
             </div>
         </section>
 
-        <!-- Research Intake Submission Section -->
+        <!-- Episode 250 Example Section -->
+        <section class="example-card" id="example-250" aria-label="Example episode">
+            <span class="section-label">EXAMPLE</span>
+            <h2 class="example-title">250: What Exactly is Infinity?</h2>
+            <div class="example-links-grid">
+                <a href="https://open.spotify.com/episode/1sUNnANbczGUpY8os0i03z" target="_blank" rel="noopener noreferrer" class="example-link-tile">
+                    <span class="example-link-icon">🎙</span>
+                    <span class="example-link-text"><strong>Podcast</strong><small>Listen on Spotify</small></span>
+                    <span class="example-link-arrow">↗</span>
+                </a>
+                <a href="https://www.youtube.com/watch?v=0rs7RP2Letw" target="_blank" rel="noopener noreferrer" class="example-link-tile">
+                    <span class="example-link-icon">▶</span>
+                    <span class="example-link-text"><strong>Longform &middot; YouTube</strong><small>Watch the full film</small></span>
+                    <span class="example-link-arrow">↗</span>
+                </a>
+                <div class="example-link-tile example-link-tile-multi">
+                    <span class="example-link-icon">▦</span>
+                    <span class="example-link-text">
+                        <strong>Sample clips</strong>
+                        <span class="example-sublinks">
+                            <a href="https://www.instagram.com/shutoshabot/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <span aria-hidden="true">&middot;</span>
+                            <a href="https://www.youtube.com/playlist?list=PLIX4sFsmu37q8rU8HKTLhdLPZQadcvx-K" target="_blank" rel="noopener noreferrer">YouTube</a>
+                            <span aria-hidden="true">&middot;</span>
+                            <a href="https://www.tiktok.com/@shutoshabot" target="_blank" rel="noopener noreferrer">TikTok</a>
+                        </span>
+                    </span>
+                </div>
+                <a href="https://open.spotify.com/show/7doWf0GON9JsG6r8igc7RE" target="_blank" rel="noopener noreferrer" class="example-link-tile">
+                    <span class="example-link-icon">🎧</span>
+                    <span class="example-link-text"><strong>Longform &middot; Spotify</strong><small>Video &amp; audio show</small></span>
+                    <span class="example-link-arrow">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Research Submission Section (Emails Brownie@muse.ai — No GitHub Login) -->
         <section class="submission-section" id="submission-section">
-            <span class="section-label">DIRECT INTAKE PORTAL</span>
+            <span class="section-label">SUBMIT RESEARCH</span>
 
             <div class="submission-card">
                 <div class="submission-header">
-                    <h2 class="submission-title">Submit Research for AI &amp; Peer Review</h2>
-                    <p class="submission-subtitle">Fill out your paper or article details below. Ingestion is 100% open-access, cookie-free, and published under CC BY-SA 4.0.</p>
+                    <h2 class="submission-title">Submit your published paper</h2>
+                    <p class="submission-subtitle">Submissions go directly to <code>Brownie@muse.ai</code>. All follow-up happens over email &mdash; no GitHub login required.</p>
                 </div>
 
                 <form id="native-intake-form" onsubmit="handleNativeSubmission(event)" class="intake-form">
                     <div class="form-grid">
                         <div class="form-group">
-                            <label for="submitter-name">Author / Submitter Name *</label>
-                            <input type="text" id="submitter-name" required placeholder="e.g., Dr. Alice Vance or @username">
+                            <label for="submitter-name">Your name *</label>
+                            <input type="text" id="submitter-name" name="name" required placeholder="e.g., Dr. Alice Vance">
                         </div>
 
                         <div class="form-group">
-                            <label for="research-title">Research / Paper Title *</label>
-                            <input type="text" id="research-title" required placeholder="e.g., Quantum Memory Limits in Distributed Consensus">
+                            <label for="submitter-email">Your email *</label>
+                            <input type="email" id="submitter-email" name="email" required placeholder="you@university.edu">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="research-url">Primary Article / Source URL *</label>
-                            <input type="url" id="research-url" required placeholder="https://arxiv.org/abs/... or https://yourblog.com/paper">
+                            <label for="research-title">Paper title *</label>
+                            <input type="text" id="research-title" name="title" required placeholder="e.g., Quantum Memory Limits in Distributed Consensus">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="code-url">Code Repository / Supplemental Link (Optional)</label>
-                            <input type="url" id="code-url" placeholder="https://github.com/... (optional)">
+                            <label for="research-url">Published paper URL *</label>
+                            <input type="url" id="research-url" name="url" required placeholder="https://arxiv.org/abs/... or https://doi.org/...">
                         </div>
 
                         <div class="form-group span-full">
-                            <label for="research-abstract">Abstract &amp; Core Thesis *</label>
-                            <textarea id="research-abstract" rows="4" required placeholder="Briefly state your core findings, methodology, and key takeaways..."></textarea>
+                            <label for="research-abstract">Abstract / core thesis *</label>
+                            <textarea id="research-abstract" name="abstract" rows="5" required placeholder="Briefly share your core findings and thesis..."></textarea>
                         </div>
                     </div>
 
-                    <!-- Ingestion Pipeline Feedback Output -->
-                    <div id="intake-progress-box" class="intake-progress-box" style="display: none;">
-                        <div class="progress-title">⚡ Ingestion Pipeline Execution:</div>
-                        <div id="progress-step-1" class="progress-step">⏳ [1/4] Validating research schema...</div>
-                        <div id="progress-step-2" class="progress-step">⏳ [2/4] Initializing deepMind Mempool staging...</div>
-                        <div id="progress-step-3" class="progress-step">⏳ [3/4] Formatting ingestion payload...</div>
-                        <div id="progress-step-4" class="progress-step">⏳ [4/4] Opening GitHub Issue portal...</div>
+                    <!-- Email Submission Confirmation Panel -->
+                    <div id="submission-confirmation" class="submission-confirmation" style="display: none;" role="status" aria-live="polite">
+                        <div class="confirm-title">✓ Ready to send to <strong>Brownie@muse.ai</strong></div>
+                        <p class="confirm-desc">Your email client should open with your paper details pre-filled. If it didn&rsquo;t open automatically, use the button below or copy the message into your email app.</p>
+                        <div class="confirm-actions">
+                            <a id="confirm-mailto-link" href="mailto:Brownie@muse.ai" class="btn-confirm-primary">Open Email Client (Brownie@muse.ai) ↗</a>
+                            <button type="button" id="confirm-copy-btn" class="btn-confirm-secondary" onclick="copySubmissionText(this)">Copy Email Text</button>
+                        </div>
                     </div>
 
                     <div class="form-actions">
                         <button type="submit" id="submit-btn" class="btn-submit-form">
-                            <span>Submit Research to Mempool</span>
+                            <span>Submit Research Paper</span>
                             <span class="btn-arrow">→</span>
                         </button>
                     </div>
@@ -195,176 +156,75 @@
             </div>
         </section>
 
-        <!-- Creation Suite / Open Source Apps Showcase Section -->
-        <section class="apps-section" id="apps">
-            <span class="section-label">CREATION SUITE &bull; OPEN SOURCE APPS</span>
-            <div class="apps-header-wrap">
-                <h2 class="apps-main-title">Shutri Content Creation Cockpits</h2>
-                <p class="apps-subtitle">
-                    Purpose-built desktop authoring cockpits for research ingestion and multi-modal dissemination. 
-                    <span class="apps-screen-notice"><i class="notice-icon">🖥️</i> Currently designed for wide screens (PC &bull; Mac)</span> &bull; 100% Free &amp; Open Source.
-                </p>
-            </div>
-
-            <div class="apps-grid">
-                <!-- App Card 1: Shutri MD² -->
-                <div class="app-card">
-                    <div class="app-image-wrap">
-                        <img src="assets/apps/shutri-md2-app.png" alt="Shutri MD2 Ingestion &amp; Publishing Cockpit" class="app-screenshot" loading="lazy">
-                        <div class="app-badge-overlay">01 &bull; INGESTION &amp; LEDGER</div>
-                    </div>
-                    <div class="app-content">
-                        <div class="app-title-row">
-                            <h3 class="app-title">Shutri MD²</h3>
-                            <span class="app-version-tag">mdIngest Cockpit</span>
-                        </div>
-                        <p class="app-description">
-                            A publishing workstation designed for research ledger curation. Automates markdown ingestion, active draft staging in the Mempool, 21-episode block template assembly, and local mdServe testing before remote chain synchronization.
-                        </p>
-                        <div class="app-features-list">
-                            <span class="app-feat-pill">Mempool Draft Staging</span>
-                            <span class="app-feat-pill">21-Episode Block Assembly</span>
-                            <span class="app-feat-pill">mdBook / PWA Output</span>
-                        </div>
-                        <div class="app-actions">
-                            <a href="https://github.com/ashutoshmjain/mdIngest" target="_blank" rel="noopener noreferrer" class="btn-app-repo">
-                                <span>Explore mdIngest Repository</span>
-                                <span class="btn-arrow">↗</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- App Card 2: Shutri DDMA -->
-                <div class="app-card">
-                    <div class="app-image-wrap">
-                        <img src="assets/apps/shutri-ddma-app.png" alt="Shutri DDMA Media Automation &amp; Curator Cockpit" class="app-screenshot" loading="lazy">
-                        <div class="app-badge-overlay">03 &bull; MEDIA AUTOMATION</div>
-                    </div>
-                    <div class="app-content">
-                        <div class="app-title-row">
-                            <h3 class="app-title">Shutri DDMA</h3>
-                            <span class="app-version-tag">Dynamic Dissemination</span>
-                        </div>
-                        <p class="app-description">
-                            A media curation cockpit for automated multi-modal production. Features interactive word-level transcript alignment, AI bridge synthesis, locked 740&times;740 video clip generation, and seamless master episode compilation.
-                        </p>
-                        <div class="app-features-list">
-                            <span class="app-feat-pill">Word-Level Transcript Sync</span>
-                            <span class="app-feat-pill">740&times;740 Locked Clips</span>
-                            <span class="app-feat-pill">Master Video Export</span>
-                        </div>
-                        <div class="app-actions">
-                            <a href="https://github.com/ashutoshmjain/ddma" target="_blank" rel="noopener noreferrer" class="btn-app-repo">
-                                <span>Explore DDMA Repository</span>
-                                <span class="btn-arrow">↗</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Minimalist Footer (Clean & Streamlined) -->
+        <!-- Minimalist Footer with Platform Links -->
         <footer class="footer-container">
-            <div class="footer-brand">
-                <span class="footer-title">Shutri Collaborative Intelligence Registry</span>
-                <p class="footer-desc">An open-access, non-commercial research substrate. Governed by Creative Commons CC BY-SA 4.0.</p>
-            </div>
-
             <div class="footer-social-section">
-                <span class="social-label">Podcast &amp; Social Syndication Channels:</span>
+                <span class="social-label">Find us</span>
                 <div class="social-pills-wrap">
-                    <a href="https://open.spotify.com/show/7doWf0GON9JsG6r8igc7RE" target="_blank" class="social-pill pill-spotify">Spotify</a>
-                    <a href="https://podcasts.apple.com/us/podcast/deep-dive-with-gemini/id1844532251" target="_blank" class="social-pill pill-apple">Apple Podcasts</a>
-                    <a href="https://music.youtube.com/playlist?list=PLIX4sFsmu37qtJMlv-VzMYWM26M1QyXTe" target="_blank" class="social-pill pill-ytm">YouTube Music</a>
-                    <a href="https://www.youtube.com/playlist?list=PLIX4sFsmu37q8rU8HKTLhdLPZQadcvx-K" target="_blank" class="social-pill pill-youtube">YouTube</a>
-                    <a href="https://fountain.fm/show/7LBvZT6ffpGyubvk8aSF" target="_blank" class="social-pill pill-fountain">Fountain.fm</a>
-                    <a href="https://www.tiktok.com/@shutoshabot" target="_blank" class="social-pill pill-tiktok">TikTok</a>
-                    <a href="https://www.instagram.com/shutoshabot/" target="_blank" class="social-pill pill-instagram">Instagram</a>
+                    <a href="https://open.spotify.com/show/7doWf0GON9JsG6r8igc7RE" target="_blank" rel="noopener noreferrer" class="social-pill pill-spotify">Spotify</a>
+                    <a href="https://podcasts.apple.com/us/podcast/deep-dive-with-gemini/id1844532251" target="_blank" rel="noopener noreferrer" class="social-pill pill-apple">Apple Podcasts</a>
+                    <a href="https://www.youtube.com/playlist?list=PLIX4sFsmu37q8rU8HKTLhdLPZQadcvx-K" target="_blank" rel="noopener noreferrer" class="social-pill pill-youtube">YouTube</a>
+                    <a href="https://www.instagram.com/shutoshabot/" target="_blank" rel="noopener noreferrer" class="social-pill pill-instagram">Instagram</a>
+                    <a href="https://www.tiktok.com/@shutoshabot" target="_blank" rel="noopener noreferrer" class="social-pill pill-tiktok">TikTok</a>
+                    <a href="https://fountain.fm/show/7LBvZT6ffpGyubvk8aSF" target="_blank" rel="noopener noreferrer" class="social-pill pill-fountain">Fountain.fm</a>
+                    <span class="social-pill social-pill-muted" title="LinkedIn channel">LinkedIn</span>
+                    <span class="social-pill social-pill-muted" title="X channel">X</span>
+                    <span class="social-pill social-pill-muted" title="Nostr relays">Nostr</span>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <span>&copy; 2026 Shutri Initiative. Powered by Google Antigravity &amp; Gemini.</span>
+                <span>&copy; 2026 Shutri Initiative. Open source.</span>
             </div>
         </footer>
     </div>
 
-    <!-- Web-Rendered About & Manifesto Modal (No GitHub redirect needed) -->
+    <!-- Concise About Modal -->
     <div id="about-modal" class="modal-overlay" onclick="closeAboutModal(event)">
         <div class="modal-card modal-large" onclick="event.stopPropagation()">
             <div class="modal-header">
                 <div class="modal-header-icon">📜</div>
                 <div class="modal-header-text">
-                    <h3>About Shutri &amp; The Manifesto (v0.1)</h3>
-                    <p>A Reference Architecture for Open Peer Review</p>
+                    <h3>About Shutri</h3>
+                    <p>What we do, plainly.</p>
                 </div>
                 <button class="modal-close-btn" onclick="closeAboutModal()" aria-label="Close modal">✕</button>
             </div>
             <div class="modal-body about-modal-content">
                 <div class="about-lead-box">
-                    "Artificial Intelligence has substantially reduced the cost of generating knowledge. The challenge is no longer generating information &mdash; <strong>the challenge is reviewing it.</strong>"
+                    You submit your published paper. We turn it into a NotebookLM podcast, infographic clips, and a longform film &mdash; all open source.
                 </div>
 
-                <h4>Core Objective</h4>
-                <p>Shutri is an open-access, non-commercial substrate designed for domain experts who wish to launch independent, peer-reviewed registries. While we operate <code>deepDive</code> as a reference implementation, our primary mission is to democratize the peer review process itself.</p>
+                <h4>How it works</h4>
+                <p>Send us your published paper URL, abstract, and email address via the submission form (delivered to <code>Brownie@muse.ai</code>). All follow-up happens over email &mdash; no GitHub login or special accounts required.</p>
 
-                <h4>The Architectural Model</h4>
-                <div class="about-pillars-grid">
-                    <div class="about-pillar-box" style="border-color: rgba(217, 119, 6, 0.4);">
-                        <strong>Apex Layer &bull; Google NotebookLM</strong>
-                        <span>Final interactive intelligence layer &mdash; questioning and cross-examining the accumulated research knowledgebase.</span>
-                    </div>
-                    <div class="about-pillar-box" style="border-color: rgba(217, 119, 6, 0.25);">
-                        <strong>Main Roof Tier &bull; deepDive Publication</strong>
-                        <span>Living reference implementation &mdash; automated markdown ingestion, offline PWA registry, and locked 740&times;740 infographics.</span>
-                    </div>
-                    <div class="about-pillar-box">
-                        <strong>01. Ingestion Pillar</strong>
-                        <span>Automated ingestion engine (<code>mdIngest</code>), static mdBook builds, and offline PWA publication.</span>
-                    </div>
-                    <div class="about-pillar-box">
-                        <strong>02. Knowledge Pillar</strong>
-                        <span>Open GitHub Issue Mempool staging, structured schema templates, and immutable chain recording.</span>
-                    </div>
-                    <div class="about-pillar-box">
-                        <strong>03. Dissemination Pillar</strong>
-                        <span>DDMA automation generating 740&times;740 video infographics, storyboard mosaics, and social syndication.</span>
-                    </div>
-                </div>
-
-                <h4>Governing Principles</h4>
-                <ul class="about-principles-list">
-                    <li><strong>Zero Operational Cost:</strong> Built completely on free, open substrates (GitHub, GitHub Pages, mdBook, Nostr relays).</li>
-                    <li><strong>Public-by-Default Review:</strong> Research evaluation is conducted in the open rather than behind closed editorial walls.</li>
-                    <li><strong>Proof of Attention:</strong> Reviewer contributions are verifiably timestamped and attributed in an immutable ledger.</li>
-                </ul>
+                <h4>Open-source pipeline</h4>
+                <p>The entire production pipeline is open source and maintained in <a href="https://github.com/ashutoshmjain/mdIngest" target="_blank" rel="noopener noreferrer">mdIngest</a>.</p>
             </div>
             <div class="modal-actions">
                 <button class="btn-modal-action primary" onclick="closeAboutModal()">
                     <span>Got it</span>
                 </button>
-                <button class="btn-modal-action secondary" onclick="window.open('https://github.com/ashutoshmjain/shutri/blob/main/manifesto.md', '_blank');">
-                    <span>View Raw Manifesto on GitHub ↗</span>
+                <button class="btn-modal-action secondary" onclick="closeAboutModal(); scrollToSubmissionForm();">
+                    <span>Submit Research Paper &rarr;</span>
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- Mobile NotebookLM Instruction Modal -->
+    <!-- Mobile Public Notebook (NotebookLM) Modal -->
     <div id="mobile-notebook-modal" class="modal-overlay" onclick="closeNotebookModal(event)">
         <div class="modal-card" onclick="event.stopPropagation()">
             <div class="modal-header">
                 <div class="modal-header-icon">📓</div>
                 <div class="modal-header-text">
-                    <h3>Google NotebookLM</h3>
-                    <p>Shutri Shared Research Intelligence</p>
+                    <h3>Public Notebook</h3>
+                    <p>Shutri Shared NotebookLM</p>
                 </div>
                 <button class="modal-close-btn" onclick="closeNotebookModal()" aria-label="Close modal">✕</button>
             </div>
             <div class="modal-body">
-                <p class="modal-lead">Access the interactive AI deepMind research dialogue directly on your mobile device:</p>
+                <p class="modal-lead">Open the shared research notebook directly on your mobile device:</p>
                 <div class="modal-instructions-list">
                     <div class="modal-step">
                         <span class="step-badge">Option 1</span>
@@ -384,7 +244,7 @@
             </div>
             <div class="modal-actions">
                 <button class="btn-modal-action primary" onclick="launchNotebookDirect()">
-                    <span>Open NotebookLM</span>
+                    <span>Open Public Notebook</span>
                     <span>↗</span>
                 </button>
                 <button class="btn-modal-action secondary" onclick="copyNotebookLink(this)">
@@ -394,7 +254,7 @@
         </div>
     </div>
 
-    <!-- Universal Slide-Out Drawer Menu (Both Desktop and Mobile) -->
+    <!-- Universal Slide-Out Hamburger Drawer (About, Other works, Pipeline Application, Submit) -->
     <div id="mobile-menu-overlay" class="mobile-menu-overlay" onclick="toggleMobileMenu()">
         <div class="mobile-menu-drawer" onclick="event.stopPropagation()">
             <div class="mobile-menu-header">
@@ -406,49 +266,32 @@
             </div>
             <div class="mobile-menu-links">
                 <!-- Section 1: About -->
-                <div class="drawer-group-title">1 &mdash; ABOUT</div>
+                <div class="drawer-group-title">ABOUT</div>
                 <a href="#" class="menu-item highlight" onclick="toggleMobileMenu(); openAboutModal(event);">
                     <span class="menu-icon">📜</span>
                     <div class="menu-item-text">
                         <strong>About Shutri</strong>
-                        <span>Concise manifesto summary on web</span>
+                        <span>What we do, plainly.</span>
                     </div>
                 </a>
 
-                <!-- Section 2: Audio & Media -->
-                <div class="drawer-group-title" style="margin-top:0.75rem;">2 &mdash; AUDIO &amp; MEDIA</div>
-                <a href="https://deepdive.shutri.com/ddma/docs/index.html?mode=audio" target="_blank" class="menu-item" onclick="toggleMobileMenu()">
-                    <span class="menu-icon">🎧</span>
-                    <div class="menu-item-text">
-                        <strong>Slopcast (Audio Preview)</strong>
-                        <span>Audio side of Editor's Preview</span>
-                    </div>
-                </a>
-                <a href="#apps" class="menu-item" onclick="toggleMobileMenu()">
-                    <span class="menu-icon">🖥️</span>
-                    <div class="menu-item-text">
-                        <strong>Creation Apps (MD² &amp; DDMA)</strong>
-                        <span>Open source authoring cockpits</span>
-                    </div>
-                </a>
-
-                <!-- Section 3: Other Works -->
-                <div class="drawer-group-title" style="margin-top:0.75rem;">3 &mdash; OTHER WORKS</div>
-                <a href="https://gita.shutri.com" target="_blank" class="menu-item" onclick="toggleMobileMenu()">
+                <!-- Section 2: Other Works -->
+                <div class="drawer-group-title" style="margin-top:0.75rem;">OTHER WORKS</div>
+                <a href="https://gita.shutri.com" target="_blank" rel="noopener noreferrer" class="menu-item" onclick="toggleMobileMenu()">
                     <span class="menu-icon">🪷</span>
                     <div class="menu-item-text">
                         <strong>Gita Publication</strong>
                         <span>gita.shutri.com</span>
                     </div>
                 </a>
-                <a href="https://mahabharata.shutri.com" target="_blank" class="menu-item" onclick="toggleMobileMenu()">
+                <a href="https://mahabharata.shutri.com" target="_blank" rel="noopener noreferrer" class="menu-item" onclick="toggleMobileMenu()">
                     <span class="menu-icon">🏹</span>
                     <div class="menu-item-text">
                         <strong>Mahabharata Publication</strong>
                         <span>mahabharata.shutri.com</span>
                     </div>
                 </a>
-                <a href="https://maholvi.shutri.com" target="_blank" class="menu-item" onclick="toggleMobileMenu()">
+                <a href="https://maholvi.shutri.com" target="_blank" rel="noopener noreferrer" class="menu-item" onclick="toggleMobileMenu()">
                     <span class="menu-icon">📖</span>
                     <div class="menu-item-text">
                         <strong>Maholvi Publication</strong>
@@ -456,60 +299,44 @@
                     </div>
                 </a>
 
-                <!-- Section 4: Specifications & Repositories -->
-                <div class="drawer-group-title" style="margin-top:0.75rem;">SPECIFICATIONS &amp; CODE</div>
-                <a href="https://github.com/ashutoshmjain/shutri/blob/main/SOUL.md" target="_blank" class="menu-item" onclick="toggleMobileMenu()">
-                    <span class="menu-icon">📐</span>
-                    <div class="menu-item-text">
-                        <strong>SOUL.md Blueprint</strong>
-                        <span>System architecture design</span>
-                    </div>
-                </a>
-                <a href="https://github.com/ashutoshmjain/shutri/blob/main/SMS_ARCHITECTURE.md" target="_blank" class="menu-item" onclick="toggleMobileMenu()">
+                <!-- Section 3: Pipeline Application -->
+                <div class="drawer-group-title" style="margin-top:0.75rem;">PIPELINE APPLICATION</div>
+                <a href="https://github.com/ashutoshmjain/mdIngest" target="_blank" rel="noopener noreferrer" class="menu-item" onclick="toggleMobileMenu()">
                     <span class="menu-icon">⚙️</span>
                     <div class="menu-item-text">
-                        <strong>SMS Master Architecture</strong>
-                        <span>3-Pillar specification</span>
-                    </div>
-                </a>
-                <a href="https://github.com/ashutoshmjain/shutri" target="_blank" class="menu-item" onclick="toggleMobileMenu()">
-                    <span class="menu-icon">📦</span>
-                    <div class="menu-item-text">
-                        <strong>GitHub Repository</strong>
-                        <span>ashutoshmjain/shutri</span>
+                        <strong>mdIngest</strong>
+                        <span>Open-source pipeline application.</span>
                     </div>
                 </a>
             </div>
             <div class="mobile-menu-actions">
-                <button class="menu-action-btn primary" onclick="toggleMobileMenu(); scrollToSubmissionForm();">
+                <button class="menu-action-btn primary" id="drawer-submit-btn" onclick="toggleMobileMenu(); scrollToSubmissionForm();">
                     <span>Submit Research Paper</span>
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- Sticky Bottom Navigation Bar (Mobile Screens Only - 4 Core Tabs with SLOPCAST) -->
-    <nav class="bottom-nav-bar">
+    <!-- Sticky Bottom Navigation Bar (Mobile Screens Only - 3 Core Tabs) -->
+    <nav class="bottom-nav-bar" aria-label="Mobile navigation">
         <a href="https://deepdive.shutri.com" target="_blank" rel="noopener noreferrer" class="nav-tab">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
             <span>PUBLICATION</span>
+        </a>
+        <a href="#" onclick="handleNotebookClick(event)" class="nav-tab">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span>PUBLIC NOTEBOOK</span>
         </a>
         <a href="https://deepdive.shutri.com/ddma/docs/index.html" target="_blank" rel="noopener noreferrer" class="nav-tab">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
             <span>INFOGRAPHICS</span>
         </a>
-        <a href="#" onclick="handleNotebookClick(event)" class="nav-tab">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-            <span>NOTEBOOKLM</span>
-        </a>
-        <a href="https://deepdive.shutri.com/ddma/docs/index.html?mode=audio" target="_blank" rel="noopener noreferrer" class="nav-tab">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
-            <span>SLOPCAST</span>
-        </a>
     </nav>
 
     <script>
         const DIRECT_NOTEBOOK_URL = "https://notebooklm.google.com/notebook/423ab1b2-3722-4e3f-875c-3ea1606ef4fc/preview";
+        const SUBMISSION_EMAIL = "Brownie@muse.ai";
+        let lastPreparedSubmissionText = "";
 
         function isMobileDevice() {
             return window.innerWidth <= 768 || /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
@@ -525,7 +352,7 @@
             }
         }
 
-        function closeNotebookModal(e) {
+        function closeNotebookModal() {
             const modal = document.getElementById('mobile-notebook-modal');
             if (modal) modal.classList.remove('active');
         }
@@ -536,14 +363,14 @@
             if (modal) modal.classList.add('active');
         }
 
-        function closeAboutModal(e) {
+        function closeAboutModal() {
             const modal = document.getElementById('about-modal');
             if (modal) modal.classList.remove('active');
         }
 
         function launchNotebookDirect() {
             closeNotebookModal();
-            window.open(DIRECT_NOTEBOOK_URL, '_blank');
+            window.open(DIRECT_NOTEBOOK_URL, '_blank', 'noopener,noreferrer');
         }
 
         function copyNotebookLink(btn) {
@@ -554,7 +381,7 @@
                     setTimeout(() => { btn.innerHTML = origText; }, 2000);
                 });
             } else {
-                prompt("Copy NotebookLM link:", DIRECT_NOTEBOOK_URL);
+                prompt("Copy Public Notebook link:", DIRECT_NOTEBOOK_URL);
             }
         }
 
@@ -562,11 +389,7 @@
             const overlay = document.getElementById('mobile-menu-overlay');
             if (overlay) {
                 overlay.classList.toggle('active');
-                if (overlay.classList.contains('active')) {
-                    document.body.style.overflow = 'hidden';
-                } else {
-                    document.body.style.overflow = '';
-                }
+                document.body.style.overflow = overlay.classList.contains('active') ? 'hidden' : '';
             }
         }
 
@@ -577,49 +400,57 @@
             }
         }
 
-        function handleNativeSubmission(e) {
-            e.preventDefault();
-            const name = document.getElementById('submitter-name').value;
-            const title = document.getElementById('research-title').value;
-            const url = document.getElementById('research-url').value;
-            const codeUrl = document.getElementById('code-url').value;
-            const abstract = document.getElementById('research-abstract').value;
-
-            triggerIntakePipeline(name, title, url, codeUrl, abstract);
+        function buildSubmissionMailto(name, email, title, url, abstractText) {
+            const subject = `[Shutri Paper Submission] ${title}`;
+            const body = [
+                `Paper Title: ${title}`,
+                `Published Paper URL: ${url}`,
+                `Submitted By: ${name}`,
+                `Reply Email: ${email}`,
+                ``,
+                `Abstract / Core Thesis:`,
+                abstractText,
+                ``,
+                `---`,
+                `Submitted via shutri.com (all communication via email)`
+            ].join('\n');
+            lastPreparedSubmissionText = `To: ${SUBMISSION_EMAIL}\nSubject: ${subject}\n\n${body}`;
+            return `mailto:${SUBMISSION_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         }
 
-        function triggerIntakePipeline(name, title, url, codeUrl, abstract) {
-            const box = document.getElementById('intake-progress-box');
-            box.style.display = 'block';
+        function handleNativeSubmission(e) {
+            e.preventDefault();
+            const name = (document.getElementById('submitter-name').value || '').trim();
+            const email = (document.getElementById('submitter-email').value || '').trim();
+            const title = (document.getElementById('research-title').value || '').trim();
+            const url = (document.getElementById('research-url').value || '').trim();
+            const abstractText = (document.getElementById('research-abstract').value || '').trim();
 
-            const s1 = document.getElementById('progress-step-1');
-            const s2 = document.getElementById('progress-step-2');
-            const s3 = document.getElementById('progress-step-3');
-            const s4 = document.getElementById('progress-step-4');
+            const mailtoUrl = buildSubmissionMailto(name, email, title, url, abstractText);
+            const confirmBox = document.getElementById('submission-confirmation');
+            const mailtoLink = document.getElementById('confirm-mailto-link');
+            if (mailtoLink) mailtoLink.href = mailtoUrl;
+            if (confirmBox) confirmBox.style.display = 'block';
 
-            setTimeout(() => { s1.innerText = "✅ [1/4] Research schema validated."; }, 600);
-            setTimeout(() => { s2.innerText = "✅ [2/4] deepMind Mempool staging initialized."; }, 1200);
-            setTimeout(() => { s3.innerText = "✅ [3/4] Ingestion payload formatted."; }, 1800);
-            setTimeout(() => {
-                s4.innerText = "✅ [4/4] Opening GitHub Issues portal...";
-                
-                const issueTitle = `[INTAKE] Research Submission: ${title}`;
-                const issueBody = `### 📌 Research Overview
-- **Research Title:** ${title}
-- **Primary Submitter / Author:** ${name}
-- **Source URL:** ${url}
-${codeUrl ? `- **Code Repository:** ${codeUrl}\n` : ''}
----
-### 🎯 Abstract & Core Thesis
-${abstract}
+            // Trigger visitor's email client to Brownie@muse.ai (no GitHub login/issues)
+            try {
+                window.location.href = mailtoUrl;
+            } catch (err) {
+                // Fallback link remains visible inside #submission-confirmation
+            }
+        }
 
----
-*Submitted via the Intake Portal on [shutri.com](https://shutri.com)*`;
-
-                const issueUrl = `https://github.com/ashutoshmjain/shutri/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}&labels=mempool,research-intake`;
-                
-                window.open(issueUrl, '_blank', 'noopener,noreferrer');
-            }, 2400);
+        function copySubmissionText(btn) {
+            if (!lastPreparedSubmissionText) return;
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(lastPreparedSubmissionText).then(() => {
+                    const orig = btn.textContent;
+                    btn.textContent = '✓ Copied!';
+                    setTimeout(() => { btn.textContent = orig; }, 2000);
+                });
+            } else {
+                prompt('Copy submission email:', lastPreparedSubmissionText);
+            }
         }
     </script>
 </body>
