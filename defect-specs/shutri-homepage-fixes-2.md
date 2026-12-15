@@ -6,3 +6,4 @@
 Screenshot 2026-12-15 08:12 PST check last three reference only.
 Correct every Brownie@muse.ai to bownie@muse.ai including About How it works.
 Wire Spotify longform https://open.spotify.com/episode/0tYSCfn4RGjzrtFw6kCzeu and X https://x.com/ashutoshmjain.
+LinkedIn https://www.linkedin.com/in/ashutoshmjain/
