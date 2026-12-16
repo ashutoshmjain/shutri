@@ -37,6 +37,8 @@ function runStaticHtmlChecks(indexPath) {
         'PUBLICATION',
         'PUBLIC NOTEBOOK',
         'INFOGRAPHICS',
+        'MEDIA PIPE',
+        'https://muse.ai/s/media-pipe-xoxp6gxrnxgkxaxr6/ZAfHPtu6TxnH09LRJW-sa3KNtWbHSpKYjhvHpIB02t4',
         'You submit your published paper.',
         '250: What Exactly is Infinity?',
         'https://open.spotify.com/episode/1sUNnANbczGUpY8os0i03z',
@@ -134,10 +136,10 @@ async function runHardwareMatchedPortalTests() {
             if (!layout.title.includes('Shutri')) throw new Error(`Bad title: ${layout.title}`);
             if (layout.scrollW > layout.innerW + 2) throw new Error(`Horizontal overflow: scrollW=${layout.scrollW} > innerW=${layout.innerW}`);
             if (layout.hasSlopcast) throw new Error('Slopcast still visible in body text');
-            if (JSON.stringify(layout.desktopNavTexts) !== JSON.stringify(['PUBLICATION', 'PUBLIC NOTEBOOK', 'INFOGRAPHICS'])) {
+            if (JSON.stringify(layout.desktopNavTexts) !== JSON.stringify(['PUBLICATION', 'PUBLIC NOTEBOOK', 'INFOGRAPHICS', 'MEDIA PIPE'])) {
                 throw new Error(`Unexpected desktop nav: ${JSON.stringify(layout.desktopNavTexts)}`);
             }
-            if (JSON.stringify(layout.mobileNavTexts) !== JSON.stringify(['PUBLICATION', 'PUBLIC NOTEBOOK', 'INFOGRAPHICS'])) {
+            if (JSON.stringify(layout.mobileNavTexts) !== JSON.stringify(['PUBLICATION', 'NOTEBOOK', 'INFOGRAPHICS', 'MEDIA PIPE'])) {
                 throw new Error(`Unexpected mobile nav: ${JSON.stringify(layout.mobileNavTexts)}`);
             }
             console.log(`  ✅ [${dev.name}] Layout, 3-tab nav, no overflow (${layout.scrollW}px <= ${layout.innerW}px).`);

@@ -94,21 +94,26 @@ html, body {
 .desktop-nav {
     display: flex;
     align-items: center;
-    gap: 2rem;
+    gap: 1.5rem;
 }
 
 .nav-tab-link {
     font-family: var(--font-mono);
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     font-weight: 600;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.06em;
     color: var(--text-dark-secondary);
     text-decoration: none;
     text-transform: uppercase;
     padding: 0.4rem 0.2rem;
     position: relative;
+    white-space: nowrap;
     transition: color 0.2s ease;
     cursor: pointer;
+}
+
+.nav-tab-link-accent {
+    color: var(--accent-amber-dark);
 }
 
 .nav-tab-link:hover {
@@ -1391,7 +1396,7 @@ html, body {
         align-items: center !important;
         justify-content: center !important;
         flex: 1 1 0px !important;
-        width: 33.333% !important;
+        width: 25% !important;
         min-width: 0 !important;
         gap: 3px !important;
         text-decoration: none !important;
@@ -1419,6 +1424,10 @@ html, body {
         font-size: 0.52rem !important;
         line-height: 1 !important;
         white-space: nowrap !important;
+    }
+
+    .nav-tab-accent {
+        color: var(--accent-amber-dark) !important;
     }
 
     .nav-tab:active {
